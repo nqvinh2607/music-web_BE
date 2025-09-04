@@ -3,6 +3,6 @@ import { Router } from 'express';
 
 export const configFwUserRoute = (router: Router) => {
 
-  router.post('/framework/user', createUser);
+  router.post('/user', createUser);
 
 };
